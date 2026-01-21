@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Lemonade</string>
+    <string name="tree">Tap the lemon tree to select a lemon</string>
+    <string name="squeeze">Keep tapping the lemon to squeeze it</string>
+    <string name="drink">Tap the lemonade to drink it</string>
+    <string name="empty">Tap the empty glass to start again</string>
+    <string name="desc_tree">Lemon tree</string>
+    <string name="desc_lemon">Lemon</string>
+    <string name="desc_glass">Glass of lemonade</string>
+    <string name="desc_empty">Empty glass</string>
+    <string name="lemonade">Lemonade</string>
+</resources>
